@@ -12,8 +12,8 @@
         <Description>RJSON -- JSON with multiple inheritances, references and commands</Description>
         <PackageTags>JSON;EJSON;JSON Extension;RJSON;JSON Inheritance;JSON References;JSON Commands</PackageTags>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
-        <PackageProjectUrl>https://github.com/0xMaxLab/rjson-parser</PackageProjectUrl>
-        <RepositoryUrl>https://github.com/0xMaxLab/rjson-parser.git</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/bibidibubidi/rjson-parser</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/bibidibubidi/rjson-parser.git</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
         <PackageReadmeFile>README.md</PackageReadmeFile>
 

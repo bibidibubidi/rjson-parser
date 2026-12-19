@@ -11,13 +11,13 @@
     "JSON References",
     "JSON Commands"
   ],
-  "homepage": "https://github.com/0xMaxLab/rjson-parser#readme",
+  "homepage": "https://github.com/bibidibubidi/rjson-parser#readme",
   "bugs": {
-    "url": "https://github.com/0xMaxLab/rjson-parser/issues"
+    "url": "https://github.com/bibidibubidi/rjson-parser/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/0xMaxLab/rjson-parser.git"
+    "url": "git+https://github.com/bibidibubidi/rjson-parser.git"
   },
   "license": "MIT",
   "author": "Maximilian Schwarz",

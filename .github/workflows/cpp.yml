@@ -1,0 +1,56 @@
+name: C++
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Install Conan
+        run: |
+          pip install "conan>=2.35,<3"
+          conan profile detect
+
+      - name: Install test dependencies
+        run: >
+          conan install
+          --requires=nlohmann_json/3.12.0
+          --requires=gtest/1.17.0
+          -g CMakeDeps -g CMakeToolchain
+          -s compiler.cppstd=17
+          --output-folder=build/ci
+          --build=missing
+
+      - name: Build unit tests
+        run: |
+          cmake -S . -B build/ci -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release -DRJSON_BUILD_TESTS=ON
+          cmake --build build/ci --config Release --parallel
+
+      - name: Run unit tests
+        run: ctest --test-dir build/ci -C Release --output-on-failure --no-tests=error
+
+      # Builds the recipe exactly like a consumer would and runs test_package
+      - name: Build Conan package
+        run: conan create . -s compiler.cppstd=17 --build=missing

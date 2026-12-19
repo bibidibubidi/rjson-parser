@@ -20,10 +20,10 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/0xMaxLab/rjson-parser"
-Repository = "https://github.com/0xMaxLab/rjson-parser"
-Issues = "https://github.com/0xMaxLab/rjson-parser/issues"
-Documentation = "https://github.com/0xMaxLab/rjson-parser/wiki"
+Homepage = "https://github.com/bibidibubidi/rjson-parser"
+Repository = "https://github.com/bibidibubidi/rjson-parser"
+Issues = "https://github.com/bibidibubidi/rjson-parser/issues"
+Documentation = "https://github.com/bibidibubidi/rjson-parser/wiki"
 
 [tool.setuptools.packages.find]
 where = ["src/python"]

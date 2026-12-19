@@ -10,7 +10,7 @@
 ## AI Disclaimer
 **RichJSON** was originally written without LLMs in GML (Game Maker Language) before it was then migrated to Java Script without using LLMs, however it was translated to Java, Python, C# and C++ by using LLMs, so keep that in mind when using these languages that there might occur bugs due to the used LLMs or limitation due to the language itself.
 
-## 📦 Get Started ([You can find the Wiki here.](https://github.com/0xMaxLab/rjson-parser/wiki))
+## 📦 Get Started ([You can find the Wiki here.](https://github.com/bibidibubidi/rjson-parser/wiki))
 
 * 👉 [npm (javascript/typescript)](https://www.npmjs.com/package/@rjson/parser)
 ```
@@ -41,7 +41,7 @@ dotnet add package rjson-parser
 ```python
 # conanfile.py of your project
 def requirements(self):
-    self.requires("rjson-parser/1.3.0", git="0xMaxLab/rjson-parser@v1.3.0-cpp")
+    self.requires("rjson-parser/1.3.0", git="bibidibubidi/rjson-parser@v1.3.0-cpp")
 ```
 ```
 conan install . --build=missing
@@ -52,8 +52,9 @@ target_link_libraries(your_target rjson::parser)
 ```
 
 <details><summary>Older Conan, or without the <code>git</code> trait</summary>
+
 ```
-git clone --branch v1.3.0-cpp https://github.com/0xMaxLab/rjson-parser.git
+git clone --branch v1.3.0-cpp https://github.com/bibidibubidi/rjson-parser.git
 conan create rjson-parser --build=missing
 ```
 Then use `self.requires("rjson-parser/1.3.0")` or `rjson-parser/1.3.0` in `conanfile.txt`.
@@ -66,7 +67,7 @@ Then use `self.requires("rjson-parser/1.3.0")` or `rjson-parser/1.3.0` in `conan
 
 ## 🌟 Why RichJSON?
 
-RichJSON is optimized to store JSON data in a space-efficient manner. While standard JSON often suffers from "data bloat" due to repeated objects, RichJSON allows you to define data once and reference it everywhere. **Read more about in the [documentation](https://github.com/0xMaxLab/rjson-parser/wiki).**
+RichJSON is optimized to store JSON data in a space-efficient manner. While standard JSON often suffers from "data bloat" due to repeated objects, RichJSON allows you to define data once and reference it everywhere. **Read more about in the [documentation](https://github.com/bibidibubidi/rjson-parser/wiki).**
 
 > [!NOTE]
 > This library is optimized for **compact storage and network bandwidth savings**. It is designed for scenarios where reducing IO and footprint is more critical than raw writing or querying throughput.
@@ -84,7 +85,7 @@ RichJSON maintains **100% compatibility** with standard JSON parsers while intro
 
 ---
 
-## 🛠️ How It Works ([read more...](https://github.com/0xMaxLab/rjson-parser/wiki))
+## 🛠️ How It Works ([read more...](https://github.com/bibidibubidi/rjson-parser/wiki))
 
 RichJSON transforms static files into dynamic structures. Here is the "magic" in action:
 
@@ -128,4 +129,4 @@ The output is a fully resolved, standard JSON object where all references are hy
 }
 ```
 
-# Auther's recomendation: start reading the [Wiki](https://github.com/0xMaxLab/rjson-parser/wiki)
+# Auther's recomendation: start reading the [Wiki](https://github.com/bibidibubidi/rjson-parser/wiki)

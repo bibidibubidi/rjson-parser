@@ -10,12 +10,12 @@
 
     <name>rjson-parser</name>
     <description>RJSON -- JSON with multiple inheritances, references and commands (Java implementation)</description>
-    <url>https://github.com/0xMaxLab/rjson-parser</url>
+    <url>https://github.com/bibidibubidi/rjson-parser</url>
 
     <licenses>
         <license>
             <name>MIT License</name>
-            <url>https://github.com/0xMaxLab/rjson-parser/blob/main/LICENSE</url>
+            <url>https://github.com/bibidibubidi/rjson-parser/blob/main/LICENSE</url>
             <distribution>repo</distribution>
         </license>
     </licenses>
@@ -23,14 +23,14 @@
     <developers>
         <developer>
             <name>0xMaxLab</name>
-            <url>https://github.com/0xMaxLab</url>
+            <url>https://github.com/bibidibubidi</url>
         </developer>
     </developers>
 ^
     <scm>
-        <connection>scm:git:https://github.com/0xMaxLab/rjson-parser.git</connection>
-        <developerConnection>scm:git:https://github.com/0xMaxLab/rjson-parser.git</developerConnection>
-        <url>https://github.com/0xMaxLab/rjson-parser</url>
+        <connection>scm:git:https://github.com/bibidibubidi/rjson-parser.git</connection>
+        <developerConnection>scm:git:https://github.com/bibidibubidi/rjson-parser.git</developerConnection>
+        <url>https://github.com/bibidibubidi/rjson-parser</url>
         <tag>HEAD</tag>
     </scm>
 

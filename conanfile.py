@@ -13,8 +13,8 @@ class RjsonParserConan(ConanFile):
     version = "1.3.0"
     description = "RichJSON: JSON with inheritance, references and commands"
     license = "MIT"
-    url = "https://github.com/0xMaxLab/rjson-parser"
-    homepage = "https://github.com/0xMaxLab/rjson-parser"
+    url = "https://github.com/bibidibubidi/rjson-parser"
+    homepage = "https://github.com/bibidibubidi/rjson-parser"
     topics = ("json", "parser", "configuration", "references", "inheritance")
     package_type = "library"
     settings = "os", "arch", "compiler", "build_type"
